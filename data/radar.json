@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T00:04:39.403576+00:00",
-  "count": 30,
+  "generated_at": "2026-11-30T23:59:00.449859+00:00",
+  "count": 27,
   "items": [
     {
       "url": "https://arxiv.org/abs/2610.35193",
@@ -22,378 +22,333 @@
       "limitations": "학회·저널 게재 정보가 없는 프리프린트 서베이이며 성능 향상 실험 결과로 해석하면 안 된다. 좋은 후속 버전만으로 개선 절차 자체의 우월성을 주장할 수 없다. 본인 연구 실적이 아니다.",
       "interview_question": "내부 점수가 향상돼도 배포하지 않아야 하는 경우는? 에이전트와 개선 알고리즘의 개선을 어떻게 분리 검증하며, 메모리까지 변경되면 롤백 범위는 어디까지인가?",
       "application_idea": "설계 제안·미실행: 프롬프트와 메모리 버전 및 승인 근거를 기록하고 개발·승인·독립 보고 평가를 분리한다. 보안 회귀·비용·롤백을 추적하며 동일 초기 상태와 예산으로 개선 절차를 비교한다.",
-      "source_checked_at": "2026-11-28T00:04:39.403570+00:00",
+      "source_checked_at": "2026-11-30T23:59:00.449855+00:00",
       "commentary_review": "reviewed"
     },
     {
-      "url": "https://arxiv.org/abs/2611.34944",
-      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
       "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.527405+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403639+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34943",
-      "title": "Tracking Any Point with Agentic Visual Reasoning",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528238+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403663+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34935",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528407+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403683+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34934",
-      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
-      "source": "arxiv",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
       "categories": [
         "trust"
       ],
-      "collected_at": "2026-11-28T00:04:11.528426+00:00",
+      "collected_at": "2026-11-30T23:58:35.322329+00:00",
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403701+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.449902+00:00"
     },
     {
-      "url": "https://arxiv.org/abs/2611.34930",
-      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+      "url": "https://arxiv.org/abs/2611.37955",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
       "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528537+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403719+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34929",
-      "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528565+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403737+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34920",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents",
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528701+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403780+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34907",
-      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents",
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528763+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403797+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34884",
-      "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528859+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403814+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34875",
-      "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528915+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403832+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34870",
-      "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.528936+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403849+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34864",
-      "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-      "source": "arxiv",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
       "categories": [
         "multimodal"
       ],
-      "collected_at": "2026-11-28T00:04:11.528973+00:00",
+      "collected_at": "2026-11-30T23:58:35.322412+00:00",
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403865+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.449924+00:00"
     },
     {
-      "url": "https://arxiv.org/abs/2611.34863",
-      "title": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2611.37948",
+      "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
       "source": "arxiv",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
+      "categories": [
+        "multimodal",
+        "training"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322507+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.449943+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37942",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "source": "arxiv",
+      "published": "2026-11-27",
       "categories": [
         "training"
       ],
-      "collected_at": "2026-11-28T00:04:11.528996+00:00",
+      "collected_at": "2026-11-30T23:58:35.322614+00:00",
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403883+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.449961+00:00"
     },
     {
-      "url": "https://arxiv.org/abs/2611.34862",
-      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
       "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529017+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403898+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34858",
-      "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "training"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529079+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403915+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34852",
-      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents",
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529118+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403930+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34840",
-      "title": "Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents",
-        "training"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529212+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403946+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34839",
-      "title": "Diffusion Steering via Adaptive Reward Estimation and Resampling",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529232+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403961+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34831",
-      "title": "Repairing the Trustworthiness of Distilled Language Models",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529267+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403977+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34830",
-      "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "generation",
-        "training"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529286+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.403994+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34823",
-      "title": "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529372+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404009+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34819",
-      "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "trust"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529409+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404024+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34818",
-      "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "agents",
-        "training"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529428+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404039+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34816",
-      "title": "Transferring Architecture as an Optimization Prior",
-      "source": "arxiv",
-      "published": "2026-11-25",
-      "categories": [
-        "training"
-      ],
-      "collected_at": "2026-11-28T00:04:11.529471+00:00",
-      "verification": "metadata-verified",
-      "commentary_review": "not-reviewed",
-      "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404052+00:00"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.34813",
-      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-      "source": "arxiv",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
       "categories": [
         "agents"
       ],
-      "collected_at": "2026-11-28T00:04:11.529503+00:00",
+      "collected_at": "2026-11-30T23:58:35.322637+00:00",
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404067+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.449978+00:00"
     },
     {
-      "url": "https://arxiv.org/abs/2611.34799",
-      "title": "Split-RL: Local Conflict Resolution in Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.37936",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
       "source": "arxiv",
-      "published": "2026-11-25",
+      "published": "2026-11-27",
+      "categories": [
+        "agents"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322677+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.449993+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37932",
+      "title": "Mundo: Towards Customizable World Models",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322713+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450007+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37929",
+      "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "trust",
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322732+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450022+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37917",
+      "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+      "source": "arxiv",
+      "published": "2026-11-27",
       "categories": [
         "training"
       ],
-      "collected_at": "2026-11-28T00:04:11.529620+00:00",
+      "collected_at": "2026-11-30T23:58:35.322753+00:00",
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404081+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.450038+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37906",
+      "title": "A Proactive Longitudinal Clinical Agent for ICU Monitoring",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "agents"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322791+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450052+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37899",
+      "title": "Generative Ising Models on a Quantum Annealer",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322850+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450065+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37898",
+      "title": "AnyStitch: Generative Large Parallax Image Stitching",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322867+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450079+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37884",
+      "title": "Exploring the Potential of Multi-objective Optimization for Single-task Model Learning",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "training"
+      ],
+      "collected_at": "2026-11-30T23:58:35.322923+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450094+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37881",
+      "title": "Puns Lost in Translation: A Location-Based Measure and Benchmark for English-French Pun Translation",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "trust"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323028+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450110+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37880",
+      "title": "The Role of Recurrent Memory in Event-Based Vision",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "agents"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323052+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450124+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37877",
+      "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "agents"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323073+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450139+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37871",
+      "title": "Evaluating the Diagnostic Contribution of Learned Myocardial Motion Beyond Volumetric Indices in Cine MRI",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "trust"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323112+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450154+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37858",
+      "title": "MineNetTrace: A trajectory inference approach and Sentinel-2 benchmark for global mine monitoring",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "trust",
+        "mlops"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323201+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450169+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37849",
+      "title": "ADEPT: Expert-Guided Policy Learning for Visual Game Agents via Action-Focused Step-Level Supervision",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "agents"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323284+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450185+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37839",
+      "title": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323448+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450200+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37838",
+      "title": "GeoGroup: Scalable Geometry-Preserving Dictionary Sharing for LLM Compression",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "mlops"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323466+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450213+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37798",
+      "title": "Let It Glow: Controllable Emissification of Non-Emissive Textured 3D Assets with Video Diffusion Priors",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "generation"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323695+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450229+00:00"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.37768",
+      "title": "Staged Contrastive Pretraining of Heterogeneous Pathology Cohorts: Aligning H&E with IHC, Transcriptomics, and Proteomics",
+      "source": "arxiv",
+      "published": "2026-11-27",
+      "categories": [
+        "training"
+      ],
+      "collected_at": "2026-11-30T23:58:35.323756+00:00",
+      "verification": "metadata-verified",
+      "commentary_review": "not-reviewed",
+      "authorship": "source-metadata",
+      "source_checked_at": "2026-11-30T23:59:00.450244+00:00"
     },
     {
       "url": "https://openai.com/index/managing-frontier-ai-risk/",
@@ -408,7 +363,7 @@
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404106+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.450268+00:00"
     },
     {
       "url": "https://openai.com/index/the-kings-trust-and-openai/",
@@ -422,7 +377,7 @@
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404131+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.450312+00:00"
     },
     {
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
@@ -436,8 +391,8 @@
       "verification": "metadata-verified",
       "commentary_review": "not-reviewed",
       "authorship": "source-metadata",
-      "source_checked_at": "2026-11-28T00:04:39.404154+00:00"
+      "source_checked_at": "2026-11-30T23:59:00.450334+00:00"
     }
   ],
-  "content_digest": "0a353782eb7559c94d8f36db22bb4ff6fb44e053c1377cf2bf80044e3e7eaf3d"
+  "content_digest": "a23da7bd35859c873c4f3ebe2231fc9677234b738fdb5e71b39588207b58e45d"
 }
